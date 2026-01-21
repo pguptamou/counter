@@ -5,7 +5,7 @@ import Counter from './Counter';
 function App() {
   return (
     <div >
-      <h1>Ist changes</h1>
+      <h1>2nd changes</h1>
       <Counter/>
     </div>
   );
